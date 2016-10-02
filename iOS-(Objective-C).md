@@ -17,12 +17,16 @@
 
 URLからJsonファイルを読み込む場合
 ```objective-c
+#import "AdSwitcherConfigLoader.h"
+
 NSURL *url = [NSURL URLWithString:@"http://yourdomain/adswitcher.json"];
 [[AdSwitcherConfigLoader sharedInstance] startLoad:url];
 ```
 
 リソースからJsonファイルを読み込む場合
 ```objective-c
+#import "AdSwitcherConfigLoader.h"
+
 NSString *path = [[NSBundle mainBundle] pathForResource:@"adswitcher" ofType:@"json"];
 NSData *jsonData = [NSData dataWithContentsOfFile:path];
 [[AdSwitcherConfigLoader sharedInstance] loadJson:jsonData];
@@ -37,14 +41,16 @@ NSData *jsonData = [NSData dataWithContentsOfFile:path];
 `testMode`を`YES`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
 
 ```objective-c
-    AdSwitcherBannerView *bannerView =
-    [[AdSwitcherBannerView alloc] initWithConfigLoader:viewController
-                                          configLoader:[AdSwitcherConfigLoader sharedInstance]
-                                              category:@"banner"
-                                              testMode:NO
-                                                adSize:BannerAdSize_320x50];
-    [viewController.view addSubview:bannerView];
-    [bannerView load];
+#import "AdSwitcherBannerView.h"
+
+AdSwitcherBannerView *bannerView =
+[[AdSwitcherBannerView alloc] initWithConfigLoader:viewController
+                                      configLoader:[AdSwitcherConfigLoader sharedInstance]
+                                          category:@"banner"
+                                          testMode:NO
+                                            adSize:BannerAdSize_320x50];
+[viewController.view addSubview:bannerView];
+[bannerView load];
 ```
 
 ## インタースティシャル広告の表示
@@ -52,17 +58,19 @@ NSData *jsonData = [NSData dataWithContentsOfFile:path];
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
 
 ```objective-c
-    AdSwitcherInterstitial *interstitial =
-    [[AdSwitcherInterstitial alloc] initWithConfigLoader:viewController
-                                            configLoader:[AdSwitcherConfigLoader sharedInstance]
-                                                category:@"interstitial"
-                                                testMode:YES];
+#import "AdSwitcherInterstitial.h"
+
+AdSwitcherInterstitial *interstitial =
+[[AdSwitcherInterstitial alloc] initWithConfigLoader:viewController
+                                        configLoader:[AdSwitcherConfigLoader sharedInstance]
+                                            category:@"interstitial"
+                                            testMode:YES];
 ```
 
 広告のロード完了後に`show`を呼び出すことで、インタースティシャル広告が表示されます。
 
 ```objective-c
-    [interstitial show];
+[interstitial show];
 ```
 
 
