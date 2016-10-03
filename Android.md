@@ -32,7 +32,7 @@ AdSwitcherConfigLoader.getInstance().loadJson(jsonString);
 `AdSwitcherBannerView`インスタンスを生成し、`addView`で追加します。<br>
 `load`を実行することで、広告のロードを開始します。<br>
 引数の`category`には、設定ファイルのJsonのキー値を指定してください。<br>
-`testMode`を`YES`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
+`testMode`を`true`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
 
 ```java
 AdSwitcherBannerView bannerView = new AdSwitcherBannerView(activity,
@@ -54,7 +54,7 @@ bannerView.load();
 
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
 引数の`category`には、設定ファイルのJsonのキー値を指定してください。<br>
-`testMode`を`YES`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
+`testMode`を`true`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
 
 ```java
 AdSwitcherInterstitial interstitial = new AdSwitcherInterstitial(
