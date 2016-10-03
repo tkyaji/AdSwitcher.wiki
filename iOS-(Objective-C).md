@@ -67,7 +67,8 @@ AdSwitcherBannerView *bannerView =
 ## インタースティシャル広告の表示
 
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
-引数の`category`には、設定ファイルのJsonのキー値を指定してください。
+引数の`category`には、設定ファイルのJsonのキー値を指定してください。<br>
+`testMode`を`YES`にした場合、対応しているAdapterについては、テスト用の広告が表示されるようになります。
 
 ```objective-c
 #import "AdSwitcherInterstitial.h"
