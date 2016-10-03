@@ -6,7 +6,8 @@
 
 3. adswitcher-ios-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkのAdapterをXcodeプロジェクトに追加します。
 
-4. AdNetworkのSDKをXcodeプロジェクトに追加します。
+4. AdNetworkのSDKをXcodeプロジェクトに追加します。<br>
+なお、AdNetworkによっては**Build Settings**の設定が必要なものがありますので、SDKのマニュアルに従って設定してください。
 
 
 # 使い方
@@ -82,3 +83,11 @@ AdSwitcherInterstitial *interstitial =
 ```
 
 
+### イベントの受信
+
+以下のメソッドで、各イベント発生時のコールバックを登録できます。
+
+* setAdLoadedHandler:
+* setAdShownHandler:
+* setAdClosedHandler:
+* setAdClickedHandler:
