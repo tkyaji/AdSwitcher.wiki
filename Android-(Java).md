@@ -45,7 +45,9 @@ bannerView.load();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-
+* setAdReceivedListener
+* setAdShownListener
+* setAdClickedListener
 
 
 ## インタースティシャル広告の表示
@@ -67,3 +69,7 @@ interstitial.show();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
+* setAdLoadedListener
+* setAdShownListener
+* setAdClosedListener
+* setAdClickedListener
