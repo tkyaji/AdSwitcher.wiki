@@ -3,7 +3,7 @@
 * [概要](概要)
 * [設定ファイル](設定ファイル)
 * [iOS](iOS)
-  * APIリファレンス
+  * [APIリファレンス (iOS)](APIリファレンス-(iOS))
 * [Android](Android)
   * APIリファレンス
 * [Unity](Unity)
