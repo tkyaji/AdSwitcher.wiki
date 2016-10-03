@@ -36,7 +36,7 @@ AdSwitcherConfigLoader.getInstance().loadJson(jsonString);
 
 ```java
 AdSwitcherBannerView bannerView = new AdSwitcherBannerView(activity,
-        AdSwitcherConfigLoader.getInstance(), "banner", BannerAdSize.SIZE_320X50);
+        AdSwitcherConfigLoader.getInstance(), "banner", BannerAdSize.SIZE_320X50, false);
 parent.addView(bannerView);
 bannerView.load();
 ```
@@ -55,8 +55,8 @@ bannerView.load();
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
 
 ```java
-AdSwitcherInterstitial interstitial =
-        new AdSwitcherInterstitial(activity, AdSwitcherConfigLoader.getInstance(), "interstitial");
+AdSwitcherInterstitial interstitial = new AdSwitcherInterstitial(
+        activity, AdSwitcherConfigLoader.getInstance(), "interstitial", false);
 ```
 
 広告のロード完了後に`show`を呼び出すことで、インタースティシャル広告が表示されます。
