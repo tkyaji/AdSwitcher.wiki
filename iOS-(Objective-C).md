@@ -53,6 +53,16 @@ AdSwitcherBannerView *bannerView =
 [bannerView load];
 ```
 
+### イベントの受信
+
+以下のメソッドで、各イベント発生時のコールバックを登録できます。
+
+* [setAdReceivedHandler:](AdSwitcherBannerView#setadreceivedhandler)
+* [setAdShownHandler:](AdSwitcherBannerView#setadshownhandler)
+* [setAdClickedHandler:](AdSwitcherBannerView#setadclickedhandler)
+
+
+
 ## インタースティシャル広告の表示
 
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
