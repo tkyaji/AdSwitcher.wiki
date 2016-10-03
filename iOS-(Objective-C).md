@@ -48,7 +48,8 @@ AdSwitcherBannerView *bannerView =
 [[AdSwitcherBannerView alloc] initWithConfigLoader:viewController
                                       configLoader:[AdSwitcherConfigLoader sharedInstance]
                                           category:@"banner"
-                                            adSize:BannerAdSize_320x50];
+                                            adSize:BannerAdSize_320x50
+                                          testMode:NO];
 [viewController.view addSubview:bannerView];
 [bannerView load];
 ```
@@ -66,6 +67,7 @@ AdSwitcherBannerView *bannerView =
 ## インタースティシャル広告の表示
 
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
+引数の`category`には、設定ファイルのJsonのキー値を指定してください。
 
 ```objective-c
 #import "AdSwitcherInterstitial.h"
@@ -73,7 +75,8 @@ AdSwitcherBannerView *bannerView =
 AdSwitcherInterstitial *interstitial =
 [[AdSwitcherInterstitial alloc] initWithConfigLoader:viewController
                                         configLoader:[AdSwitcherConfigLoader sharedInstance]
-                                            category:@"interstitial"];
+                                            category:@"interstitial"
+                                            testMode:NO];
 ```
 
 広告のロード完了後に`show`を呼び出すことで、インタースティシャル広告が表示されます。
