@@ -36,8 +36,8 @@ AdSwitcherConfigLoader.getInstance().loadJson(jsonString);
 
 ```java
 AdSwitcherBannerView bannerView = new AdSwitcherBannerView(activity,
-        AdSwitcherConfigLoader.getInstance(), "banner", BannerAdSize.SIZE_320X50, false);
-layout.addView(bannerView);
+        AdSwitcherConfigLoader.getInstance(), "banner", BannerAdSize.SIZE_320X50);
+parent.addView(bannerView);
 bannerView.load();
 ```
 
