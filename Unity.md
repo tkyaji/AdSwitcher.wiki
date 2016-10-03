@@ -9,11 +9,45 @@
 4. AdNetworkのSDKをUnityプロジェクトに追加します。iOS、AndroidそれぞれのSDKが必要になります。<br>
 iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置してください。(ビルド時にリソースファイルがコピーされます)
 
-5. Androidで必要になる、Google Play Services関連のjarファイルをインポートします。
+5. `play-services-ads`等の、Google Play Services関連のjarファイルをインポートします。
 
   5-1. [unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)をインポートします。
 
   5-2. Androidに**Switch Platform**した状態で、メニューの `Assets -> Google Play Services -> Resolve Client Jars` を実行します。
+
+
+## Android版FiveAdapterについて
+
+Android版の**Five**を使用する場合、AndroidManifest.xmlで、`android:hardwareAccelerated="true"`を設定する必要があります。<br>
+そのため、`Assets/Plugins/Android/AndroidManifest.xml` に、以下のようなAndroidManifest.xmlを配置する必要があります。
+
+```xml
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="net.adswitcher.adapter.five">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true">
+
+        <activity android:label="@string/app_name"
+            android:name="com.unity3d.player.UnityPlayerActivity"
+            android:screenOrientation="sensorPortrait"
+            android:launchMode="singleTask"
+            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale"
+            android:hardwareAccelerated="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
+```
 
 
 # 使い方
