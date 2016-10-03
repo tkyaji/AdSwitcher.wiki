@@ -1,3 +1,3 @@
-## [AdSwitcherBannerView](AdSwitcherBannerView)
+## [AdSwitcherBannerView](%5BiOS%5D--AdSwitcherBannerView)
 
-## [AdSwitcherInterstitial](AdSwitcherInterstitial)
+## [AdSwitcherInterstitial](%5BiOS%5D-AdSwitcherInterstitial)
