@@ -19,7 +19,7 @@ iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置して�
 ## Android版FiveAdapterについて
 
 Android版の**Five**を使用する場合、AndroidManifest.xmlで、`android:hardwareAccelerated="true"`を設定する必要があります。<br>
-そのため、`Assets/Plugins/Android/AndroidManifest.xml` に、以下のようなAndroidManifest.xmlを配置する必要があります。
+そのため、`Assets/Plugins/Android/AndroidManifest.xml` に、以下のようなAndroidManifest.xmlを配置します。
 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
