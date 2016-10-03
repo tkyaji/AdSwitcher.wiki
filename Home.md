@@ -5,6 +5,6 @@
 * [iOS](iOS)
   * [APIリファレンス (iOS)](APIリファレンス-(iOS))
 * [Android](Android)
-  * APIリファレンス
+  * [APIリファレンス (Android)](APIリファレンス-(Android))
 * [Unity](Unity)
-  * APIリファレンス
+  * [APIリファレンス (Unity)](APIリファレンス-(Unity))
