@@ -47,7 +47,6 @@ AdSwitcherBannerView *bannerView =
 [[AdSwitcherBannerView alloc] initWithConfigLoader:viewController
                                       configLoader:[AdSwitcherConfigLoader sharedInstance]
                                           category:@"banner"
-                                          testMode:NO
                                             adSize:BannerAdSize_320x50];
 [viewController.view addSubview:bannerView];
 [bannerView load];
@@ -73,8 +72,7 @@ AdSwitcherBannerView *bannerView =
 AdSwitcherInterstitial *interstitial =
 [[AdSwitcherInterstitial alloc] initWithConfigLoader:viewController
                                         configLoader:[AdSwitcherConfigLoader sharedInstance]
-                                            category:@"interstitial"
-                                            testMode:YES];
+                                            category:@"interstitial"];
 ```
 
 広告のロード完了後に`show`を呼び出すことで、インタースティシャル広告が表示されます。
