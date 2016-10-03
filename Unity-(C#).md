@@ -66,7 +66,8 @@ bannerView.Show();
 `AdSwitcherInterstitial`インスタンスを生成します。広告のロードは自動で開始されます。<br>
 
 ```csharp
-var interstitial = new AdSwitcherInterstitial(AdSwitcherConfigLoader.Instance, "interstitial", true);
+var interstitial = new AdSwitcherInterstitial(AdSwitcherConfigLoader.Instance,
+                                              "interstitial", true);
 ```
 
 広告のロード完了後に`Show`を呼び出すことで、インタースティシャル広告が表示されます。
