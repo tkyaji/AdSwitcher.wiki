@@ -22,30 +22,19 @@ Android版の**Five**を使用する場合、AndroidManifest.xmlで、`android:h
 そのため、`Assets/Plugins/Android/AndroidManifest.xml` に、以下のようなAndroidManifest.xmlを配置します。
 
 ```xml
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="net.adswitcher.adapter.five">
-
-    <application
-        android:allowBackup="true"
-        android:label="@string/app_name"
-        android:supportsRtl="true">
-
-        <activity android:label="@string/app_name"
-            android:name="com.unity3d.player.UnityPlayerActivity"
-            android:screenOrientation="sensorPortrait"
-            android:launchMode="singleTask"
-            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale"
-            android:hardwareAccelerated="true">
-
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-
-        </activity>
-
-    </application>
-
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.company.product">
+  <application android:icon="@drawable/app_icon" android:label="@string/app_name">
+    <activity android:name="com.unity3d.player.UnityPlayerActivity"
+             android:label="@string/app_name"
+             android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen"
+             android:hardwareAccelerated="true">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+  </application>
 </manifest>
 ```
 
@@ -81,7 +70,7 @@ var bannerView = new AdSwitcherBannerView(AdSwitcherConfigLoader.Instance,
 		                                  BannerAdSize.Size_320x50,
 		                                  BannerAdAlign.BottomCenter,
 		                                  BannerAdMargin.Zero,
-		                                  true);
+		                                  false);
 bannerView.Show();
 ```
 
@@ -103,7 +92,7 @@ bannerView.Show();
 
 ```csharp
 var interstitial = new AdSwitcherInterstitial(AdSwitcherConfigLoader.Instance,
-                                              "interstitial", true);
+                                              "interstitial", false);
 ```
 
 広告のロード完了後に`Show`を呼び出すことで、インタースティシャル広告が表示されます。
