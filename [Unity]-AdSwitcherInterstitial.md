@@ -59,6 +59,7 @@
 
 コールバックで呼び出されるAction。
 Actionの第1引数に広告情報、第２引数にロード結果が渡される。
+Androidの場合、このActionはUnityスレッド外で実行される。
 
 
 <hr>
@@ -71,8 +72,8 @@ Actionの第1引数に広告情報、第２引数にロード結果が渡され�
 
 #### handler
 
-コールバックで呼び出されるAction。
-Actionの引数に広告情報が渡される。
+コールバックで呼び出されるAction。Actionの引数に広告情報が渡される。
+Androidの場合、このActionはUnityスレッド外で実行される。
 
 <hr>
 
@@ -98,6 +99,6 @@ Actionの第1引数に広告情報、第２引数にロード結果、第3引数
 
 #### handler
 
-コールバックで呼び出されるAction。
-Actionの引数に広告情報が渡される。
+コールバックで呼び出されるAction。Actionの引数に広告情報が渡される。
+Androidの場合、このActionはUnityスレッド外で実行される。
 
