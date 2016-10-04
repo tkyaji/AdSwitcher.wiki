@@ -78,9 +78,9 @@ bannerView.Show();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-* SetAdReceivedHandler
-* SetAdShownHandler
-* SetAdClickedHandler
+* [SetAdReceivedHandler](%5BUnity%5D-AdSwitcherBannerView#void-setadreceivedhandleraction-handler)
+* [SetAdShownHandler](%5BUnity%5D-AdSwitcherBannerView#void-setadshownhandleraction-handler)
+* [SetAdClickedHandler](%5BUnity%5D-AdSwitcherBannerView#void-setadclickedhandleraction-handler)
 
 
 
@@ -106,7 +106,7 @@ interstitial.Show();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-* SetAdLoadedHandler
-* SetAdShownHandler
-* SetAdClosedHandler
-* SetAdClickedHandler
+* [SetAdLoadedHandler](%5BUnity%5D-AdSwitcherInterstitial#void-setadloadedhandleraction-handler)
+* [SetAdShownHandler](%5BUnity%5D-AdSwitcherInterstitial#void-setadshownhandleraction-handler)
+* [SetAdClosedHandler](%5BUnity%5D-AdSwitcherInterstitial#void-setadclosedhandleraction-handler)
+* [SetAdClickedHandler](%5BUnity%5D-AdSwitcherInterstitial#void-setadclickedhandleraction-handler)
