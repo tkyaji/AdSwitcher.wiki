@@ -45,9 +45,9 @@ bannerView.load();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-* setAdReceivedListener
-* setAdShownListener
-* setAdClickedListener
+* [setAdReceivedListener](net.adswitcher.AdSwitcherBannerView#void-setadreceivedlisteneradreceivedlistener-listener)
+* [setAdShownListener](net.adswitcher.AdSwitcherBannerView#void-setadshownlisteneradshownlistener-listener)
+* [setAdClickedListener](net.adswitcher.AdSwitcherBannerView#void-setadclickedlisteneradclickedlistener-listener)
 
 
 ## インタースティシャル広告の表示
@@ -71,7 +71,7 @@ interstitial.show();
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-* setAdLoadedListener
-* setAdShownListener
-* setAdClosedListener
-* setAdClickedListener
+* [setAdLoadedListener](net.adswitcher.AdSwitcherInterstitial#void-setadloadedlisteneradloadedlistener-listener)
+* [setAdShownListener](net.adswitcher.AdSwitcherInterstitial#void-setadshownlisteneradshownlistener-listener)
+* [setAdClosedListener](net.adswitcher.AdSwitcherInterstitial#void-setadclosedlisteneradclosedlistener-listener)
+* [setAdClickedListener](net.adswitcher.AdSwitcherInterstitial#void-setadclickedlisteneradclickedlistener-listener)
