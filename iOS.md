@@ -92,6 +92,6 @@ AdSwitcherInterstitial *interstitial =
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
 * [setAdLoadedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadloadedhandler)
-* [setAdShownHandler:](%5BiOS%5D-AdSwitcherInterstitial#setAdShownHandler)
-* [setAdClosedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setAdClosedHandler)
-* [setAdClickedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setAdClickedHandler)
+* [setAdShownHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadshownhandler)
+* [setAdClosedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadclosedhandler)
+* [setAdClickedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadclickedhandler)
