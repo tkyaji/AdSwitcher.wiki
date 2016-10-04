@@ -7,7 +7,7 @@
 3. adswitcher-ios-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkのAdapterをXcodeプロジェクトに追加します。
 
 4. AdNetworkのSDKをXcodeプロジェクトに追加します。<br>
-なお、AdNetworkによっては**Build Settings**の設定が必要なものがありますので、SDKのマニュアルに従って設定してください。
+なお、AdNetworkによっては**Build Settings**の設定が必要になるので、SDKのマニュアルに従って設定してください。
 
 
 # 使い方
