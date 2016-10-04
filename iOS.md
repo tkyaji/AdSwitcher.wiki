@@ -58,9 +58,9 @@ AdSwitcherBannerView *bannerView =
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
 
-* [setAdReceivedHandler:](AdSwitcherBannerView#setadreceivedhandler)
-* [setAdShownHandler:](AdSwitcherBannerView#setadshownhandler)
-* [setAdClickedHandler:](AdSwitcherBannerView#setadclickedhandler)
+* [setAdReceivedHandler:](%5BiOS%5D-AdSwitcherBannerView#setadreceivedhandler)
+* [setAdShownHandler:](%5BiOS%5D-AdSwitcherBannerView#setadshownhandler)
+* [setAdClickedHandler:](%5BiOS%5D-AdSwitcherBannerView#setadclickedhandler)
 
 
 
@@ -90,8 +90,8 @@ AdSwitcherInterstitial *interstitial =
 ### イベントの受信
 
 以下のメソッドで、各イベント発生時のコールバックを登録できます。
-
-* [setAdLoadedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadloadedhandler)
+https://github.com/tkyaji/AdSwitcher/wiki/
+* [setAdLoadedHandler:](%5BiOS%5D-AdSwitcherBannerView#setadreceivedhandler)
 * [setAdShownHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadshownhandler)
 * [setAdClosedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadclosedhandler)
 * [setAdClickedHandler:](%5BiOS%5D-AdSwitcherInterstitial#setadclickedhandler)
