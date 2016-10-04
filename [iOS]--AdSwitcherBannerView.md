@@ -25,12 +25,11 @@
 #### category
 `configLoader`でロードした[設定ファイル(Json)](設定ファイル)のcategory文字列。
 
-#### testMode
-表示するAdNetworkのAdapterがテストモード表示に対応している場合、テスト用広告が表示される。
-
 #### adSize
 バナーのサイズ(BannerAdSize)
 
+#### testMode
+表示するAdNetworkのAdapterがテストモード表示に対応している場合、テスト用広告が表示される。
 
 ### Return Value
 instancetype
