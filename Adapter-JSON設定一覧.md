@@ -27,11 +27,6 @@
 | --- | :---: | --- |
 | ad_unit_id | ◯ | AD Unit ID |
 
-### Jsonサンプル
-```
-
-```
-
 <hr>
 
 ## Nend
