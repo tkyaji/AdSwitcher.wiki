@@ -11,7 +11,7 @@ iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置して�
 
 5. `play-services-ads`等の、Google Play Services関連のjarファイルをインポートします。
 
-  5-1. [unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)をインポートします。
+  5-1. [unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)をインポートします。(**1.2.0**を使用してください)
 
   5-2. Androidに**Switch Platform**した状態で、メニューの `Assets -> Google Play Services -> Resolve Client Jars` を実行します。
 
