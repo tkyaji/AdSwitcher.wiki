@@ -4,16 +4,15 @@
 
 2. adswitcher-unity-&lt;version&gt;.zip を展開し、**AdSwitcher.unitypackage**をUnityプロジェクトにインポートします。
 
-3. adswitcher-unity-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkのAdapterの**.unitpackage**をインポートします。
+3. adswitcher-unity-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkの**.unitpackage**をインポートします。
 
 4. AdNetworkのSDKをUnityプロジェクトに追加します。iOS、AndroidそれぞれのSDKが必要になります。<br>
 iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置してください。(ビルド時にリソースファイルがコピーされます)
 
-5. `play-services-ads`等の、Google Play Services関連のjarファイルをインポートします。
-
-  5-1. [unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)をインポートします。(**1.2.0**を使用してください)
-
-  5-2. Androidに**Switch Platform**した状態で、メニューの `Assets -> Google Play Services -> Resolve Client Jars` を実行します。
+5. Androidに**Switch Platform**した状態で、メニューの<br>
+`Assets -> Play Services Resolver -> Android Resolver -> Resolve Client Jars` を実行します。<br>
+実行すると、必要なjar/aarファイルが `Assets/Plugins/Android` 配下に配置されます。<br>
+([unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)を使用しています)
 
 
 ## Android版FiveAdapterについて
