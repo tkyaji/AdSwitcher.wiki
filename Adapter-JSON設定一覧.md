@@ -9,6 +9,7 @@
 * [AppLovin](#applovin)
 * [Maio](#maio)
 * [AdColony](#adcolony)
+* [Zucks](#zucks)
 
 <hr>
 
@@ -203,5 +204,22 @@
 | --- | :---: | --- |
 | app_id | ◯ | Media ID |
 | zone_id | ◯ | Zone ID |
+
+<hr>
+
+## Zucks
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | ZucksAdapter |
+| Android | net.adswitcher.adapter.zucks.ZucksAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| frame_id | ◯ | Frame ID |
 
 <hr>
