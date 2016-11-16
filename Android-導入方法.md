@@ -6,7 +6,7 @@
 
 3. adswitcher-android-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkのAdapterをプロジェクトに追加します。
 
-4. AdNetworkのSDKをプロジェクトに追加します。
+4. **各AdNetworkのSDK**をプロジェクトに追加します。AndroidManifest.xmlの設定も、各AdNetworkのマニュアルに従って設定してください。
 
 
 # 使い方
