@@ -6,7 +6,7 @@
 
 3. adswitcher-unity-adapters-&lt;version&gt;.zip を展開し、必要なAdNetworkの**.unitpackage**をインポートします。
 
-4. AdNetworkのSDKをUnityプロジェクトに追加します。iOS、AndroidそれぞれのSDKが必要になります。<br>
+4. 各AdNetworkのSDKをUnityプロジェクトに追加します。iOS、AndroidそれぞれのSDKが必要になります。<br>
 iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置してください。(ビルド時にリソースファイルがコピーされます)
 
 5. Androidに**Switch Platform**した状態で、メニューの<br>
