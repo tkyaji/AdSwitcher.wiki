@@ -10,6 +10,9 @@
 * [Maio](#maio)
 * [AdColony](#adcolony)
 * [Zucks](#zucks)
+* [Tapjoy](#tapjoy)
+* [アドフリくん](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93-%E5%8B%95%E7%94%BB)
+* [アドフリくん 動画](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93-%E5%8B%95%E7%94%BB)
 
 <hr>
 
@@ -221,5 +224,57 @@
 | Key | 必須 | 説明 |
 | --- | :---: | --- |
 | frame_id | ◯ | Frame ID |
+
+<hr>
+
+## Tapjoy
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | TapjoyAdapter |
+| Android | net.adswitcher.adapter.tapjoy.TapjoyAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| sdk_key | ◯ | SDK Key |
+| placement | ◯ | Placement |
+
+<hr>
+
+## アドフリくん
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | AdfurikunAdapter |
+| Android | net.adswitcher.adapter.adfurikun.AdfurikunAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| app_id | ◯ | App ID |
+
+<hr>
+
+## アドフリくん 動画
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | AdfurikunVideoAdapter |
+| Android | net.adswitcher.adapter.adfurikunvideo.AdfurikunVideoAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| app_id | ◯ | App ID |
 
 <hr>
