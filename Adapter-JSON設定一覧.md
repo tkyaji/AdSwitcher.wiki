@@ -276,5 +276,6 @@
 | Key | 必須 | 説明 |
 | --- | :---: | --- |
 | app_id | ◯ | App ID |
+| ad_type |  | "reward"(リワード動画)、"interstitial"(インタースティシャル動画)の<br>いずれかを設定。デフォルト"reward" |
 
 <hr>
