@@ -70,7 +70,7 @@ var bannerView = new AdSwitcherBannerView(AdSwitcherConfigLoader.Instance,
 		                                  BannerAdAlign.BottomCenter,
 		                                  BannerAdMargin.Zero,
 		                                  false);
-bannerView.Show();
+bannerView.Load(true);
 ```
 
 ### イベントの受信
