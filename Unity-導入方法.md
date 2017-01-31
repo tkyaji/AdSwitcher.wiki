@@ -10,9 +10,8 @@
 iOSのSDKについては、`Assets/Plugins/iOS/AdSwitcher`配下に配置してください。(ビルド時にリソースファイルがコピーされます)
 
 5. Androidに**Switch Platform**した状態で、メニューの<br>
-`Assets -> Play Services Resolver -> Android Resolver -> Resolve Client Jars` を実行します。<br>
-実行すると、必要なjar/aarファイルが `Assets/Plugins/Android` 配下に配置されます。<br>
-([unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)を使用しています)
+`AdSwitcher -> Jar Resolve` を実行します。<br>
+実行すると、必要なjar/aarファイルが `Assets/Plugins/Android` 配下に配置されます。
 
 
 ## Android版FiveAdapterについて
