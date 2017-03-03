@@ -36,6 +36,12 @@ Android版の**Five**を使用する場合、AndroidManifest.xmlで、`android:h
 </manifest>
 ```
 
+## iOS版MoPubについて
+
+MoPubのiOS向けSDKに含まれる、`MRAID.bundle` には、`mraid.js`というJavascriptファイルが入っているため、
+そのままUnityに入れてしまうとこのjsファイルでコンパイルエラーが発生します。
+そのため、`MRAID.bundle`については、`Assets/StreamingAssets` ディレクトリ配下に配置することをお勧めします。
+
 
 # 使い方
 
