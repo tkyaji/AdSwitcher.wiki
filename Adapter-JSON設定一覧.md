@@ -13,6 +13,7 @@
 * [Tapjoy](#tapjoy)
 * [アドフリくん](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93)
 * [アドフリくん 動画](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93-%E5%8B%95%E7%94%BB)
+* [MoPub](#mopub)
 
 <hr>
 
@@ -277,5 +278,22 @@
 | --- | :---: | --- |
 | app_id | ◯ | App ID |
 | ad_type |  | "reward"(リワード動画)、"interstitial"(インタースティシャル動画)の<br>いずれかを設定。デフォルト"reward" |
+
+<hr>
+
+## MoPub
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | MopubAdapter |
+| Android | net.adswitcher.adapter.mopub.MopubAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| ad_unit_id | ◯ | AD Unit ID |
 
 <hr>
