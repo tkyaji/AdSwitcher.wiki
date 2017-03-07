@@ -297,3 +297,20 @@
 | ad_unit_id | ◯ | AD Unit ID |
 
 <hr>
+
+## AdMob動画
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | AdMobVideoAdapter |
+| Android | net.adswitcher.adapter.admobvideo.AdMobVideoAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| ad_unit_id | ◯ | AD Unit ID |
+
+<hr>
