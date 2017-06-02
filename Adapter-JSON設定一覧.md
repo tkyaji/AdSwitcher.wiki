@@ -15,6 +15,7 @@
 * [アドフリくん 動画](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93-%E5%8B%95%E7%94%BB)
 * [MoPub](#mopub)
 * [AdMob動画](#admob動画)
+* [Amazon](#amazon)
 
 <hr>
 
@@ -313,5 +314,22 @@
 | Key | 必須 | 説明 |
 | --- | :---: | --- |
 | ad_unit_id | ◯ | AD Unit ID |
+
+<hr>
+
+## Amazon
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | AmazonAdapter |
+| Android | net.adswitcher.adapter.amazon.AmazonAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| app_key | ◯ | App Key |
 
 <hr>
