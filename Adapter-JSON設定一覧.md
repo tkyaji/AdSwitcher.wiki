@@ -11,6 +11,7 @@
 * [AdColony](#adcolony)
 * [Zucks](#zucks)
 * [Tapjoy](#tapjoy)
+* [Vungle](#vungle)
 * [アドフリくん](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93)
 * [アドフリくん 動画](#%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93-%E5%8B%95%E7%94%BB)
 * [MoPub](#mopub)
@@ -245,6 +246,23 @@
 | --- | :---: | --- |
 | sdk_key | ◯ | SDK Key |
 | placement | ◯ | Placement |
+
+<hr>
+
+## Vungle
+
+### class_name
+
+| Platform | class_name |
+| --- | --- |
+| iOS | VungleAdapter |
+| Android | net.adswitcher.adapter.vungle.VungleAdapter |
+
+### parameters
+
+| Key | 必須 | 説明 |
+| --- | :---: | --- |
+| app_id | ◯ | Vungle Application ID |
 
 <hr>
 
